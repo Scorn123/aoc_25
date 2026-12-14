@@ -12,13 +12,12 @@ def main():
     for d in input:
         if d != last:
             if count > 0:
-                pairs.append((count+1, last))
+                pairs.append((count + 1, last))
             count = 0
             last = d
-       
-        count = count + 1
-    pairs.append((count,last))
 
+        count = count + 1
+    pairs.append((count, last))
 
     pairs.sort(key=lambda x: x[0], reverse=False)
 
@@ -27,7 +26,7 @@ def main():
         result *= pairs[i][1]
 
     print(result)
-        
+
 
 if __name__ == "__main__":
     main()

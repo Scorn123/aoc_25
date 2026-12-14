@@ -2,11 +2,13 @@ from utils.input_reader import *
 
 COLORS = 6
 
+
 def get_distance(start, end):
-    dist = end-start
+    dist = end - start
     if dist <= 0:
         dist += COLORS
     return dist
+
 
 def get_pos(color):
     if color == "r":
@@ -22,6 +24,7 @@ def get_pos(color):
     if color == "v":
         return 5
 
+
 def solve(input):
     pos_input = []
 
@@ -35,7 +38,7 @@ def solve(input):
     cur_pos = 0
 
     for c in pos_input:
-        total_distance +=get_distance(cur_pos, c)
+        total_distance += get_distance(cur_pos, c)
         cur_pos = c
 
     print(total_distance)
@@ -50,7 +53,6 @@ def main():
 
     solve(input)
 
-        
 
 if __name__ == "__main__":
     main()
