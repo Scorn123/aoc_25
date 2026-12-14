@@ -3,6 +3,7 @@ from src.utils.input_reader import read_input
 PUZZLE_1_K = 2
 PUZZLE_2_K = 12
 
+
 class JoltSelector:
 
     def __init__(self):
@@ -11,13 +12,13 @@ class JoltSelector:
 
     def process_inputs(self, inputs: list[str]):
         for s in inputs:
-            self.max_battery_1 += self.calculate_max_bat(s,PUZZLE_1_K)
-            self.max_battery_2 += self.calculate_max_bat(s,PUZZLE_2_K)
+            self.max_battery_1 += self.calculate_max_bat(s, PUZZLE_1_K)
+            self.max_battery_2 += self.calculate_max_bat(s, PUZZLE_2_K)
 
     @staticmethod
-    def calculate_max_bat( s: str, bat_length: int) -> int:
+    def calculate_max_bat(s: str, bat_length: int) -> int:
         n = len(s)
-        remove = n -bat_length
+        remove = n - bat_length
         stack = []
 
         for ch in s:
@@ -29,7 +30,7 @@ class JoltSelector:
         if remove > 0:
             stack = stack[:-remove]
 
-        return int(''.join(stack[:bat_length] ))
+        return int("".join(stack[:bat_length]))
 
     def print_solution(self):
         print(f"Solution Puzzle 1: {self.max_battery_1}")

@@ -1,15 +1,15 @@
 from pathlib import Path
-from typing import  Optional
+from typing import Optional
 
 INPUT_FOLDER_PATH = Path("../inputs")
 
 
 def read_input(
-        day: int,
-        *,
-        separator: Optional[str] = None,
-        split_whitespace: bool = False,
-        keep_empty: bool = True,
+    day: int,
+    *,
+    separator: Optional[str] = None,
+    split_whitespace: bool = False,
+    keep_empty: bool = True,
 ) -> list[str]:
     """
     Read the Advent of Code input for a given day and return a list of strings.

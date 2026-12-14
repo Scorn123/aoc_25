@@ -23,7 +23,7 @@ class IdChecker:
                 self.counter_2 += n
 
     @staticmethod
-    def is_invalid_id_1( n: int) -> bool:
+    def is_invalid_id_1(n: int) -> bool:
         s = str(n)
         length = len(s)
 
@@ -35,7 +35,7 @@ class IdChecker:
         return s[:half] == s[half:]
 
     @staticmethod
-    def is_invalid_id_2( n: int) -> bool:
+    def is_invalid_id_2(n: int) -> bool:
         s = str(n)
         length = len(s)
 
